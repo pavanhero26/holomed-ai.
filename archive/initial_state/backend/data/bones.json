@@ -1,0 +1,50 @@
+{
+  "femur": {
+    "name": "Femur",
+    "region": "Lower Limb",
+    "overview": "The femur is the longest, heaviest, and strongest bone in the human body.",
+    "function": "Supports the weight of the body and allows for locomotion.",
+    "articulations": "Hip joint (acetabulum) and knee joint (tibia and patella).",
+    "muscle_attachments": "Gluteal muscles, iliopsoas, quadriceps, and hamstrings.",
+    "blood_supply": "Profunda femoris artery and obturator artery.",
+    "nerve_relations": "Sciatic nerve and femoral nerve.",
+    "clinical_significance": "Common site for fractures in elderly (hip) and trauma (shaft).",
+    "common_fractures": "Neck fracture, intertrochanteric fracture, shaft fracture.",
+    "imaging_appearance": "Dense cortical bone with a clear medullary cavity on X-ray.",
+    "mnemonics": "F-E-M-U-R: Fastest, Extraordinary, Massive, Useful, Rigid.",
+    "viva_questions": ["Name the parts of the upper end of the femur.", "What is the angle of inclination?"],
+    "key_facts": ["Longest bone in the body", "Contributes to height significantly"]
+  },
+  "humerus": {
+    "name": "Humerus",
+    "region": "Upper Limb",
+    "overview": "The long bone of the upper arm, extending from the shoulder to the elbow.",
+    "function": "Provides structural support and serves as an insertion point for muscles of the arm.",
+    "articulations": "Glenohumeral joint (scapula) and elbow joint (radius and ulna).",
+    "muscle_attachments": "Deltoid, pectoralis major, biceps, and triceps.",
+    "blood_supply": "Anterior and posterior circumflex humeral arteries.",
+    "nerve_relations": "Axillary nerve, radial nerve, and ulnar nerve.",
+    "clinical_significance": "Surgical neck is a common site of fracture.",
+    "common_fractures": "Surgical neck fracture, mid-shaft fracture (radial nerve risk).",
+    "imaging_appearance": "Proximal head is spherical; distal end has trochlea and capitulum.",
+    "mnemonics": "H-U-M-E-R-U-S: High, Upper, Movement, Essential, Radius-Ulna Support.",
+    "viva_questions": ["Where does the radial nerve lie in the humerus?", "What muscles attach to the greater tubercle?"],
+    "key_facts": ["Articulates with the scapula", "Key bone for upper limb mobility"]
+  },
+  "skull": {
+    "name": "Skull (Cranium)",
+    "region": "Head",
+    "overview": "The bony structure that forms the head in vertebrates, supporting the structures of the face and protecting the brain.",
+    "function": "Protection of the brain and sensory organs.",
+    "articulations": "Mandible (TMJ) and cervical spine (atlas).",
+    "muscle_attachments": "Temporalis, masseter, and neck muscles.",
+    "blood_supply": "Internal and external carotid arteries.",
+    "nerve_relations": "Cranial nerves (I-XII).",
+    "clinical_significance": "Increased intracranial pressure, skull fractures.",
+    "common_fractures": "Linear fracture, depressed fracture, basilar fracture.",
+    "imaging_appearance": "Complex structure with various sutures and foramina visible on CT/X-ray.",
+    "mnemonics": "Old People From Texas Eat Spiders (Frontal, Parietal, Occipital, Temporal, Ethmoid, Sphenoid).",
+    "viva_questions": ["Name the sutures of the skull.", "What passes through the foramen magnum?"],
+    "key_facts": ["Consists of 22 bones", "Contains the smallest bones (ossicles)"]
+  }
+}
